@@ -2,7 +2,7 @@
   "id": "dev.koda.prod",
   "homepage": "https://github.com/befayer/koda-plugin-prod",
   "archive": {
-    "url": "https://github.com/befayer/koda-plugin-prod/releases/download/v0.1.0/dev.koda.prod-0.1.0.kodaplugin",
-    "sha256": "219d246346c4ada41bdbffc32428e943dc36211ab3494d20de0ce44b766bb1ea"
+    "url": "https://github.com/befayer/koda-plugin-prod/releases/download/v0.1.1/dev.koda.prod-0.1.1.kodaplugin",
+    "sha256": "75bc9786e33774628253b8b0e63a12a60b2126e872b59fb741d5917c7e6d6fc9"
   }
 }
