@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-03T11:10:10.634Z",
+  "lastUpdate": "2026-12-18T14:48:24.256Z",
   "plugins": [
     {
       "id": "dev.koda.companion",
@@ -57,6 +57,35 @@
         "url": "https://github.com/XCode-NLP/KodaPluginPresentations/releases/download/v0.2.0/dev.koda.presentations-0.2.0.kodaplugin",
         "sha256": "e3f5a5c2abb98b1f9bf8912bc71effd7677f44ea470e41c8c2731aa21ffa85c5",
         "size": 836927
+      }
+    },
+    {
+      "id": "dev.koda.prod",
+      "name": {
+        "ru": "Прод",
+        "en": "Prod"
+      },
+      "description": {
+        "ru": "Алерты, метрики и логи из Grafana: разбор инцидентов в чате, упоминания @alert: и инструменты агента.",
+        "en": "Grafana alerts, metrics and logs: triage incidents in chat, @alert: mentions and agent tools."
+      },
+      "version": "0.1.1",
+      "publisher": "Koda",
+      "permissions": [
+        "agent.tools",
+        "chat.composer",
+        "chat.context",
+        "secrets",
+        "network:localhost:3000"
+      ],
+      "homepage": "https://github.com/befayer/koda-plugin-prod",
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjYTAyNWNiIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTIyIDEyaC00bC0zIDlMOSAzbC0zIDlIMiIvPjwvc3ZnPgo=",
+      "addedAt": "2026-12-18T14:48:05.000Z",
+      "updatedAt": "2026-12-18T14:48:05.000Z",
+      "archive": {
+        "url": "https://github.com/befayer/koda-plugin-prod/releases/download/v0.1.1/dev.koda.prod-0.1.1.kodaplugin",
+        "sha256": "75bc9786e33774628253b8b0e63a12a60b2126e872b59fb741d5917c7e6d6fc9",
+        "size": 33865
       }
     },
     {
